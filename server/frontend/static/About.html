@@ -1,176 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
+<html> <head>
+<meta charset="UTF-8">
+<title>About Us</title>
+<link rel="stylesheet" href="/static/bootstrap.min.css">
+   <link rel="stylesheet" href="/static/style.css"> </head>
+<body> <div>
+<nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturq uoise; height: 1in;">
+<div class="container-fluid">
+<h2 style="padding-right: 5%;">Dealerships</h2>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs
+-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle na vigation">
+="/">Home</a>
+t Us</a>
+s</a>
+x;">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarText">
+<ul class="navbar-nav me-auto mb-2 mb-lg-0"> <li class="nav-item">
+<a class="nav-link" style="font-size: larger;" aria-current="page" href
+</li>
+<li class="nav-item">
+<a class="nav-link active" style="font-size: larger;" href="/about">Abou
+</li>
+<li class="nav-item">
+<a class="nav-link" style="font-size: larger;" href="/contact">Contact U
+</li> </ul>
+</div> </div>
+</nav>
+<div class="card" style="width: 80%; margin: auto; margin-top: 5%;">
+<div class="banner" name="about-header" style="text-align: center; padding: 20p
+<h1>About Us</h1>
+<p>Welcome to Best Cars dealership, home to the best cars in North America. We deal in the sale of domestic and imported cars at reasonable prices.</p>
+</div>
+<div style="display: flex; flex-direction: row; margin: auto; gap: 20px; padding -bottom: 20px;">
+<div class="card" style="width: 30%;">
+<img class="card-img-top" src="/static/person.png" alt="Team member"> <div class="card-body">
+<p class="title"><b>Alex Johnson</b></p> <p>Chief Executive Officer</p>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Best Cars Dealership</title>
-
-    <link rel="stylesheet" href="/static/style.css">
-    <link rel="stylesheet" href="/static/bootstrap.min.css">
-</head>
-
-<body>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-light"
-         style="background-color: darkturquoise; min-height: 1in;">
-
-        <div class="container-fluid">
-
-            <h2 style="padding-right: 5%;">Dealerships</h2>
-
-            <div class="navbar-collapse" id="navbarText">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="/">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="/about/">About Us</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="/contact/">Contact Us</a>
-                    </li>
-
-                </ul>
-            </div>
-
-        </div>
-    </nav>
-
-    <!-- About Us Header -->
-    <div class="about-header"
-         style="text-align: center; padding: 40px 20px;">
-
-        <h1>About Us</h1>
-
-        <p>
-            Welcome to Best Cars dealership, home to the best cars
-            in North America. We deal in sale of domestic and
-            imported cars at reasonable prices.
-        </p>
-
-        <p>
-            Our mission is to provide high-quality vehicles,
-            transparent pricing and exceptional customer service.
-        </p>
-
-    </div>
-
-    <!-- Our Team -->
-    <div class="container mb-5">
-
-        <h2 class="text-center mb-4">Meet Our Team</h2>
-
-        <div class="row justify-content-center g-4">
-
-            <!-- Employee 1 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <img
-                        src="https://randomuser.me/api/portraits/men/32.jpg"
-                        class="card-img-top"
-                        alt="Michael Anderson"
-                        style="height: 280px; object-fit: cover;">
-
-                    <div class="card-body text-center">
-
-                        <h4>Michael Anderson</h4>
-
-                        <h6 class="text-muted">General Manager</h6>
-
-                        <p>
-                            Oversees dealership operations,
-                            business development and customer service.
-                        </p>
-
-                        <p class="text-primary">
-                            michael@example.com
-                        </p>
-
-                    </div>
-                </div>
-            </div>
-
-            <!-- Employee 2 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <img
-                        src="https://randomuser.me/api/portraits/women/44.jpg"
-                        class="card-img-top"
-                        alt="Sarah Mitchell"
-                        style="height: 280px; object-fit: cover;">
-
-                    <div class="card-body text-center">
-
-                        <h4>Sarah Mitchell</h4>
-
-                        <h6 class="text-muted">Sales Manager</h6>
-
-                        <p>
-                            Helps customers find vehicles that match
-                            their preferences, lifestyle and budget.
-                        </p>
-
-                        <p class="text-primary">
-                            sarah@example.com
-                        </p>
-
-                    </div>
-                </div>
-            </div>
-
-            <!-- Employee 3 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <img
-                        src="https://randomuser.me/api/portraits/men/52.jpg"
-                        class="card-img-top"
-                        alt="David Wilson"
-                        style="height: 280px; object-fit: cover;">
-
-                    <div class="card-body text-center">
-
-                        <h4>David Wilson</h4>
-
-                        <h6 class="text-muted">
-                            Customer Relations Manager
-                        </h6>
-
-                        <p>
-                            Manages customer relationships,
-                            after-sales support and customer satisfaction.
-                        </p>
-
-                        <p class="text-primary">
-                            david@example.com
-                        </p>
-
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="text-center p-3"
-            style="background-color: darkturquoise;">
-
-        <p class="mb-0">
-            &copy; Best Cars Dealership. All Rights Reserved.
-        </p>
-
-    </footer>
-
-</body>
-</html>
+<p class="card-text">Alex founded Best Cars with a vision to make car buyi ng simple and transparent. He has over 15 years of experience in the automobile industry.</p >
+<p>alex.johnson@bestcars.com</p> </div>
+</div>
+<div class="card" style="width: 30%;">
+<img class="card-img-top" src="/static/person.png" alt="Team member"> <div class="card-body">
+<p class="title"><b>Priya Sharma</b></p>
+<p>Head of Sales</p>
+<p class="card-text">Priya leads our sales team across all dealerships. Sh
+e makes sure every customer finds the right car at the right price.</p> <p>priya.sharma@bestcars.com</p>
+</div> </div>
+<div class="card" style="width: 30%;">
+<img class="card-img-top" src="/static/person.png" alt="Team member"> <div class="card-body">
+<p class="title"><b>David Lee</b></p>
+<p>Customer Service Manager</p>
+<p class="card-text">David handles customer feedback and reviews. He works
+to give every buyer a great experience after their purchase.</p> <p>david.lee@bestcars.com</p>
+</div> </div>
+</div> </div>
+</div> </body> </html>
